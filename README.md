@@ -40,7 +40,7 @@ An interactive Power BI dashboard developed to analyze sales performance, profit
 
 ## Dashboard Preview
 
-![Global Superstore Dashboard](Screenshots/dashboard-overview.png)
+![Global Superstore Dashboard](dashboard-overview.png)
 
 ## Author
 Prachi Bangar
