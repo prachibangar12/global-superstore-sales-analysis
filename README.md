@@ -6,6 +6,10 @@ An interactive Power BI dashboard developed to analyze sales performance, profit
 
 This project focuses on transforming raw sales data into meaningful business insights through data cleaning, analysis, KPI development, and interactive visualizations.
 
+## Download Dashboard
+
+[Download Power BI Dashboard](Dashboard/Global_Superstore_Sales_Analysis.pbix)
+
 ## Project Objectives
 
 - Analyze overall sales and profit performance.
