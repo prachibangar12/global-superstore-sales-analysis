@@ -10,6 +10,12 @@ This project focuses on transforming raw sales data into meaningful business ins
 
 [Download Power BI Dashboard](Dashboard/Global_Superstore_Sales_Analysis.pbix)
 
+## Dataset
+
+The original Global Superstore dataset used for this project is available below.
+
+- [Download Dataset](Dataset/Global_Superstore.csv)
+
 ## Project Objectives
 
 - Analyze overall sales and profit performance.
